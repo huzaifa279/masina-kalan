@@ -1,0 +1,8 @@
+
+{
+  "name": "Masina Kalan Digital Guide",
+  "description": "A comprehensive digital guide for Village Masina Kalan, providing information on history, locations, schools, masjids, and routes in both English and Urdu.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
